@@ -1,76 +1,64 @@
-<!-- Header Animation -->
+<!-- Dark AI Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=120&section=header&text=Harish%20Kumar&fontSize=35&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Harish%20Kumar&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </p>
 
-<h3 align="center">AI & Deep Learning Engineer | Computer Vision</h3>
+<h3 align="center">AI & Deep Learning Engineer</h3>
+<h4 align="center">Computer Vision | YOLO | PyTorch</h4>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HarishKumar0502&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00FFFF&center=true&vCenter=true&lines=Computer+Vision+Engineer;YOLO+Object+Detection;PyTorch+Deep+Learning;Real+World+AI+Systems" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=HarishKumar0502&label=Profile%20Views&color=00ffff&style=flat" />
 </p>
 
 ---
 
-## Profile
+## About
 
-I design and build intelligent systems using Deep Learning and Computer Vision.  
-My work focuses on real-world AI applications, model optimization, and scalable deployment.
+I build high-performance AI systems focused on Computer Vision.  
+My work centers around YOLO-based object detection and PyTorch deep learning pipelines.
 
-Current interests:
+I focus on:
 
-- Object Detection using YOLO  
-- Deep Learning with PyTorch  
-- Computer Vision systems  
-- AI-powered backend integration  
+- Real-time object detection systems  
+- YOLO model training and optimization  
+- PyTorch model architecture design  
+- Efficient inference and deployment  
 
 ---
 
-## Technology Stack
+## Core Technologies
 
 ### Programming
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50"/>
 </p>
 
-### Deep Learning & Computer Vision
+### Deep Learning
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/yolo.svg" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="50"/>
+  <img src="https://raw.githubusercontent.com/ultralytics/assets/main/logo/Ultralytics_Logotype_Original.svg" height="50"/>
 </p>
 
-### Backend & Database
+### Computer Vision
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="50"/>
 </p>
-
-### Version Control
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45"/>
-</p>
-
----
-
-## Focus Areas
-
-- YOLO-based object detection systems  
-- PyTorch deep learning models  
-- High-performance inference pipelines  
-- Production-ready AI APIs  
 
 ---
 
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarishKumar0502&show_icons=true&theme=default" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HarishKumar0502&theme=default" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=HarishKumar0502&show_icons=true&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HarishKumar0502&theme=tokyonight" height="170"/>
 </p>
 
 ---
 
-<!-- Footer Animation -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=80&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
 </p>
