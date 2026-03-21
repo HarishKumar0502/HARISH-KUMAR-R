@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Harish%20Kumar&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </p>
 
-<h3 align="center">AI & Deep Learning Engineer</h3>
+<h3 align="center">AI Engineer</h3>
 <h4 align="center">Computer Vision | YOLO | PyTorch</h4>
 
 <p align="center">
