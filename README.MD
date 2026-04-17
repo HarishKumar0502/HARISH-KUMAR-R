@@ -3,59 +3,79 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Harish%20Kumar&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </p>
 
-<h3 align="center">AI Engineer</h3>
-<h4 align="center">Computer Vision | YOLO | PyTorch</h4>
+<h3 align="center">AI Engineer | Computer Vision Developer</h3>
+<h4 align="center">YOLO • PyTorch • Real-Time AI Systems</h4>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00FFFF&center=true&vCenter=true&lines=Computer+Vision+Engineer;YOLO+Object+Detection;PyTorch+Deep+Learning;Real+World+AI+Systems" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HarishKumar0502&label=Profile%20Views&color=00ffff&style=flat" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00FFFF&center=true&vCenter=true&lines=Computer+Vision+Engineer;YOLO+Object+Detection;PyTorch+Deep+Learning;Building+Real+World+AI+Systems" />
 </p>
 
 ---
 
-## About
+## 🚀 About Me
 
-I build high-performance AI systems focused on Computer Vision.  
-My work centers around YOLO-based object detection and PyTorch deep learning pipelines.
+I build **real-world AI systems** focused on Computer Vision and deep learning.
 
-I focus on:
-
-- Real-time object detection systems  
-- YOLO model training and optimization  
-- PyTorch model architecture design  
-- Efficient inference and deployment  
+- 🔍 Specialized in **YOLO-based object detection**
+- ⚡ Focus on **real-time AI applications**
+- 🧠 Strong foundation in **deep learning with PyTorch**
+- 🚀 Passionate about solving practical problems using AI
 
 ---
 
-## Core Technologies
+## 🧠 Featured Projects
+
+### 🔬 Blood Group Detection using Fingerprint (ML)
+- Built a machine learning model to predict blood group from fingerprint patterns  
+- Applied feature extraction and classification techniques  
+- Focused on non-invasive healthcare innovation  
+
+---
+
+### ⚡ Electricity Demand Forecasting
+- Developed time-series forecasting model using historical data  
+- Implemented feature engineering (time + lag features)  
+- Evaluated model using RMSE  
+
+---
+
+### 🌌 Anti-Gravity Simulation Engine
+- Designed a futuristic simulation of object behavior in zero-gravity environments  
+- Implemented physics-based motion and interactive controls  
+- Explored AI-driven motion prediction concepts  
+
+---
+
+## 🛠 Tech Stack
 
 ### Programming
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50"/>
-</p>
+- Python
 
-### Deep Learning
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="50"/>
-  <img src="https://raw.githubusercontent.com/ultralytics/assets/main/logo/Ultralytics_Logotype_Original.svg" height="50"/>
-</p>
+### AI / Deep Learning
+- PyTorch
+- YOLO (Ultralytics)
 
 ### Computer Vision
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="50"/>
-</p>
+- OpenCV
+
+### Data Science
+- Pandas, NumPy, Scikit-learn
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=HarishKumar0502&show_icons=true&theme=tokyonight" height="170"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=HarishKumar0502&theme=tokyonight" height="170"/>
 </p>
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn  
+- 💻 GitHub  
 
 ---
 
